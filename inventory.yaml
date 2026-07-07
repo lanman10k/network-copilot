@@ -1,0 +1,44 @@
+devices:
+
+  R1:
+    device_type: cisco_xr
+    host: 198.18.155.11
+    username: admin
+    password: 123Cisco123
+    access_interface: Bundle-Ether1
+
+  R2:
+    device_type: cisco_xr
+    host: 198.18.155.12
+    username: admin
+    password: 123Cisco123
+  R3:
+    device_type: cisco_xr
+    host: 198.18.155.13
+    username: admin
+    password: 123Cisco123
+    access_interface: Bundle-Ether1
+  R4:
+    device_type: cisco_xr
+    host: 198.18.155.14
+    username: admin
+    password: 123Cisco123
+    access_interface: Bundle-Ether1
+  R5:
+    device_type: cisco_xr
+    host: 198.18.155.15
+    username: admin
+    password: 123Cisco123
+  R6:
+    device_type: cisco_xr
+    host: 198.18.155.16
+    username: admin
+    password: 123Cisco123
+    access_interface: Bundle-Ether1
+  R9:
+    device_type: cisco_xr
+    host: 198.18.155.19
+    username: admin
+    password: 123Cisco123
+    
+           
